@@ -1,0 +1,325 @@
+{
+    "StorageKey": "PortfolioTheme",
+    "DefaultTheme": "Dark",
+    "Loader": {
+        "Image": "/loading.svg",
+        "Minimum": 700,
+        "Maximum": 2500
+    },
+    "Owner": {
+        "Name": "Teuku Maulana",
+        "Handle": "TM",
+        "Avatar": "https://github.com/MatrixTM26.png",
+        "Email": "anonymous.matrixtm26.dev@gmail.com",
+        "Description": "Creator of Emperor Security Research a.k.a EMPSEC. Specialized in adversarial attack, vulnerability research, and offensive tooling development.",
+        "Roles": [
+            "Red Team Operator",
+            "Vulnerability Researcher",
+            "Offensive Tooling Developer"
+        ],
+        "RoleInterval": 2600
+    },
+    "Sections": [
+        {
+            "Name": "Home",
+            "Icon": "fa-solid fa-house"
+        },
+        {
+            "Name": "Skills",
+            "Icon": "fa-solid fa-code"
+        },
+        {
+            "Name": "Projects",
+            "Icon": "fa-solid fa-code-branch"
+        },
+        {
+            "Name": "Gallery",
+            "Icon": "fa-solid fa-images"
+        },
+        {
+            "Name": "Contact",
+            "Icon": "fa-solid fa-envelope"
+        }
+    ],
+    "Socials": [
+        {
+            "Icon": "fa-brands fa-github",
+            "Label": "GitHub",
+            "Value": "MatrixTM26",
+            "Link": "https://github.com/MatrixTM26"
+        },
+        {
+            "Icon": "fa-brands fa-instagram",
+            "Label": "Instagram",
+            "Value": "matrix.tm26",
+            "Link": "https://instagram.com/matrix.tm26"
+        },
+        {
+            "Icon": "fa-brands fa-x-twitter",
+            "Label": "X",
+            "Value": "X_MatrixTM26",
+            "Link": "https://x.com/X_MatrixTM26"
+        },
+        {
+            "Icon": "fa-brands fa-telegram",
+            "Label": "Telegram",
+            "Value": "MatrixTM26",
+            "Link": "https://t.me/MatrixTM26"
+        }
+    ],
+    "Skills": [
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg",
+            "Name": "C"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg",
+            "Name": "C++"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg",
+            "Name": "C#"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg",
+            "Name": "Rust"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg",
+            "Name": "Go"
+        },
+        {
+            "Icon": "fa-solid fa-memory",
+            "Name": "Assembly"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
+            "Name": "Java"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg",
+            "Name": "Kotlin"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg",
+            "Name": "Dart"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg",
+            "Name": ".NET"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+            "Name": "Python"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg",
+            "Name": "Bash"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/perl/perl-original.svg",
+            "Name": "Perl"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg",
+            "Name": "PHP"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg",
+            "Name": "Ruby"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg",
+            "Name": "Lua"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
+            "Name": "PostgreSQL"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
+            "Name": "MongoDB"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg",
+            "Name": "SQLite"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg",
+            "Name": "Kafka",
+            "Invert": true
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+            "Name": "Docker"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+            "Name": "Node.js"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg",
+            "Name": "Gradle"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg",
+            "Name": "Maven"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cmake/cmake-original.svg",
+            "Name": "CMake"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
+            "Name": "GH Actions",
+            "Invert": true
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg",
+            "Name": "GitLab CI"
+        },
+        {
+            "Image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+            "Name": "Git"
+        },
+        {
+            "Icon": "fa-solid fa-code-branch",
+            "Name": "Clang/LLVM"
+        }
+    ],
+    "Categories": [
+        {
+            "Icon": "fa-solid fa-crosshairs",
+            "Name": "Offensive Security",
+            "Tags": [
+                "Pen Testing",
+                "Red Team",
+                "Exploit Dev",
+                "Priv Esc",
+                "Post-Exploitation"
+            ]
+        },
+        {
+            "Icon": "fa-solid fa-globe",
+            "Name": "Web Security",
+            "Tags": [
+                "SQLi",
+                "XSS/CSRF",
+                "SSRF/XXE",
+                "IDOR",
+                "JWT Attacks",
+                "Auth Bypass"
+            ]
+        },
+        {
+            "Icon": "fa-solid fa-search",
+            "Name": "Reconnaissance",
+            "Tags": [
+                "Subdomain Enum",
+                "Port Scan",
+                "Google Dork",
+                "DNS Enum",
+                "Shodan"
+            ]
+        },
+        {
+            "Icon": "fa-solid fa-lock",
+            "Name": "Crypto & Forensics",
+            "Tags": [
+                "Hash Cracking",
+                "Steganography",
+                "Packet Analysis",
+                "Log Analysis"
+            ]
+        }
+    ],
+    "GitHub": {
+        "Profile": "https://github.com/MatrixTM26",
+        "Timeout": 8000,
+        "InitialCount": 6,
+        "Endpoint": "https://api.github.com/users/MatrixTM26/repos?sort=pushed&per_page=100"
+    },
+    "LanguageColors": {
+        "Python": "#3572A5",
+        "JavaScript": "#f1e05a",
+        "TypeScript": "#2b7489",
+        "Shell": "#89e051",
+        "PHP": "#4F5D95",
+        "HTML": "#e34c26",
+        "CSS": "#563d7c",
+        "Java": "#b07219",
+        "Go": "#00ADD8",
+        "Ruby": "#701516",
+        "C": "#555555",
+        "C++": "#f34b7d",
+        "Rust": "#dea584",
+        "Kotlin": "#A97BFF"
+    },
+    "IconRules": [
+        {
+            "Icon": "fa-solid fa-flag",
+            "Keywords": ["ctf", "hack", "pwn"]
+        },
+        {
+            "Icon": "fa-solid fa-globe",
+            "Keywords": ["hton", "vsat", "hellcat", "demon", "probe"]
+        },
+        {
+            "Icon": "fa-solid fa-magnifying-glass",
+            "Keywords": ["scan", "recon", "osint"]
+        },
+        {
+            "Icon": "fa-solid fa-bug",
+            "Keywords": [
+                "exploit",
+                "vuln",
+                "cve",
+                "raven",
+                "corvus",
+                "phish",
+                "shell",
+                "b4ckstabber",
+                "c2"
+            ]
+        },
+        {
+            "Icon": "fa-solid fa-screwdriver-wrench",
+            "Keywords": ["tool", "script", "auto", "xss", "map"]
+        },
+        {
+            "Icon": "fa-solid fa-key",
+            "Keywords": ["crack", "pass", "hash"]
+        }
+    ],
+    "LanguageIcons": {
+        "Python": "fa-brands fa-python",
+        "JavaScript": "fa-brands fa-js",
+        "TypeScript": "fa-brands fa-js",
+        "Shell": "fa-solid fa-terminal",
+        "Java": "fa-brands fa-java",
+        "Kotlin": "fa-brands fa-java",
+        "PHP": "fa-brands fa-php",
+        "Ruby": "fa-solid fa-gem"
+    },
+    "Gallery": {
+        "ImageCount": 12,
+        "Folder": "/img/",
+        "Video": "/img/1.mp4"
+    },
+    "Headings": {
+        "Skills": {
+            "Title": "Skills & Stack",
+            "Lead": "A focused toolkit built through real-world practice, from CTF competitions to live bug bounty programs and red team engagements."
+        },
+        "Projects": {
+            "Title": "GitHub Repos"
+        },
+        "Gallery": {
+            "Title": "Gallery"
+        },
+        "Contact": {
+            "Title": "Contact",
+            "Lead": "Open to security collaborations, bug bounty partnerships, and red team engagements."
+        }
+    }
+}

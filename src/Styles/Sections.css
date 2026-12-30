@@ -1,0 +1,722 @@
+.Loader {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: grid;
+    place-content: center;
+    background: var(--Paper);
+}
+.Progress {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 40;
+    height: 3px;
+    transform-origin: left;
+    background: linear-gradient(
+        90deg,
+        var(--Accent),
+        var(--Two),
+        var(--Three),
+        var(--Four)
+    );
+}
+.Section {
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    padding: clamp(5rem, 11vh, 7.5rem) 0;
+}
+.Container {
+    width: min(1120px, 100% - 2.5rem);
+    margin-inline: auto;
+}
+.Narrow {
+    width: min(680px, 100% - 2.5rem);
+}
+header {
+    margin-bottom: 2.5rem;
+}
+.Centered {
+    text-align: center;
+}
+.Centered .Lead {
+    margin-inline: auto;
+}
+.Lead {
+    max-width: 60ch;
+    margin-top: 0.8rem;
+    color: var(--Muted);
+}
+.Muted {
+    color: var(--Muted);
+    font-size: 0.9rem;
+}
+.Actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+.Button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.75rem 1.4rem;
+    border: 1px solid var(--Line);
+    border-radius: 8px;
+    background: var(--Sheet);
+    color: var(--Ink);
+    font: 700 0.9rem var(--BodyFont);
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+.Button:hover {
+    translate: 0 -3px;
+    border-color: var(--Muted);
+    box-shadow: 0 10px 20px var(--Shadow);
+}
+.Primary {
+    background: var(--Ink);
+    border-color: var(--Ink);
+    color: var(--Paper);
+}
+.Icon {
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+}
+
+.Hero {
+    min-height: 100svh;
+    display: grid;
+    align-items: center;
+}
+.Facet {
+    position: absolute;
+    z-index: -1;
+    aspect-ratio: 1;
+    background: linear-gradient(135deg, var(--Sheet) 50%, var(--Fold) 50%);
+    transition: translate 0.2s linear;
+}
+.FacetLarge {
+    top: 8%;
+    right: -9rem;
+    width: 26rem;
+    clip-path: polygon(0 35%, 100% 0, 68% 100%);
+}
+.FacetSmall {
+    bottom: 6%;
+    left: -4rem;
+    width: 15rem;
+    clip-path: polygon(0 0, 100% 62%, 18% 100%);
+}
+.Scraps {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+.Scraps i {
+    position: absolute;
+    top: calc(8% + var(--Order) * 12%);
+    left: calc(5% + var(--Order) * 12%);
+    width: calc(12px + var(--Order) * 3px);
+    aspect-ratio: 1;
+    background: var(--Accent);
+    clip-path: polygon(50% 0, 100% 100%, 50% 72%, 0 100%);
+    opacity: 0.45;
+    animation: Float 6s calc(var(--Order) * -1.3s) ease-in-out infinite
+        alternate;
+}
+.Scraps i:nth-child(even) {
+    left: auto;
+    right: calc(var(--Order) * 8%);
+    background: var(--Two);
+}
+.Scraps i:nth-child(3n) {
+    background: var(--Three);
+}
+@keyframes Float {
+    to {
+        translate: 24px -40px;
+        rotate: 160deg;
+    }
+}
+.Watermark {
+    position: absolute;
+    z-index: -2;
+    inset: 40% 0 auto;
+    text-align: center;
+    white-space: nowrap;
+    font: 900 17vw/1 var(--DisplayFont);
+    color: var(--Line);
+    opacity: 0.3;
+}
+.HeroGrid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    align-items: center;
+    gap: 3rem;
+}
+.Word {
+    display: inline-block;
+}
+.Word span {
+    display: inline-block;
+    transform-origin: top;
+    animation: Drop 0.9s calc(0.8s + var(--Order) * 60ms)
+        cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+@keyframes Drop {
+    from {
+        opacity: 0;
+        transform: perspective(500px) rotateX(-100deg);
+    }
+}
+.Role {
+    margin: 1rem 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--Accent);
+}
+.Avatar {
+    justify-self: center;
+    position: relative;
+    width: min(340px, 75vw);
+    aspect-ratio: 1;
+}
+.Avatar::before {
+    content: "";
+    position: absolute;
+    inset: -11%;
+    background: conic-gradient(
+        var(--Accent) 12%,
+        var(--Fold) 0 37%,
+        var(--Two) 0 50%,
+        var(--Sheet) 0 62%,
+        var(--Three) 0 75%,
+        var(--Line) 0
+    );
+    clip-path: polygon(
+        50% 0,
+        65% 35%,
+        100% 50%,
+        65% 65%,
+        50% 100%,
+        35% 65%,
+        0 50%,
+        35% 35%
+    );
+    animation: Spin 30s linear infinite;
+}
+@keyframes Spin {
+    to {
+        rotate: 360deg;
+    }
+}
+.Avatar img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    clip-path: polygon(22% 0, 100% 0, 100% 78%, 78% 100%, 0 100%, 0 22%);
+}
+
+.Skills::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--Fold);
+    opacity: 0.55;
+    clip-path: polygon(0 3rem, 100% 0, 100% calc(100% - 3rem), 0 100%);
+}
+.Skills h2::after {
+    content: "";
+    display: block;
+    width: 7rem;
+    height: 14px;
+    margin: 0.6rem auto 0;
+    background: linear-gradient(
+        90deg,
+        var(--Accent) 25%,
+        var(--Two) 0 50%,
+        var(--Three) 0 75%,
+        var(--Four) 0
+    );
+    clip-path: polygon(
+        0 0,
+        25% 100%,
+        50% 0,
+        75% 100%,
+        100% 0,
+        75% 40%,
+        50% 0,
+        25% 40%
+    );
+}
+.Belts {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.6rem;
+    margin-bottom: 3.5rem;
+}
+.Ribbon {
+    overflow: hidden;
+    padding: 0.6rem 0;
+    background: var(--Sheet);
+    border-block: 1px solid var(--Line);
+    rotate: -2deg;
+    scale: 1.04;
+}
+.Ribbon:nth-child(2) {
+    rotate: 1.5deg;
+}
+.Belt {
+    display: flex;
+    width: max-content;
+    animation: Marquee 36s linear infinite;
+}
+.Backward {
+    animation-direction: reverse;
+}
+.Ribbon:hover .Belt {
+    animation-play-state: paused;
+}
+@keyframes Marquee {
+    to {
+        transform: translateX(-50%);
+    }
+}
+.Chip {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-right: 1.8rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+:root[data-theme="Dark"] .Invert {
+    filter: invert(1);
+}
+
+.Grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+    gap: 1.4rem;
+    perspective: 1000px;
+}
+.Grid > :nth-child(4n + 1) {
+    --Tone: var(--Accent);
+}
+.Grid > :nth-child(4n + 2),
+.Channels > :nth-child(even) {
+    --Tone: var(--Two);
+}
+.Grid > :nth-child(4n + 3) {
+    --Tone: var(--Three);
+}
+.Grid > :nth-child(4n) {
+    --Tone: var(--Four);
+}
+.Sheet {
+    position: relative;
+    min-width: 0;
+    padding: 1.5rem;
+    background: var(--Sheet);
+    border: 1px solid var(--Line);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px var(--Shadow);
+}
+.Sheet:hover {
+    translate: 0 -6px;
+}
+.Sheet h3 {
+    margin: 0.8rem 0 0.5rem;
+}
+.Glyph {
+    font-size: 1.6rem;
+    color: var(--Tone, var(--Accent));
+}
+.Category {
+    border-top: 5px solid var(--Tone);
+}
+.Category::after {
+    content: "";
+    position: absolute;
+    top: -1px;
+    right: -1px;
+    width: 28px;
+    aspect-ratio: 1;
+    background: linear-gradient(225deg, var(--Paper) 50%, var(--Tone) 50%);
+    transition: 0.3s;
+}
+.Category:hover::after {
+    width: 48px;
+}
+.Tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.8rem;
+}
+.Tags span {
+    padding: 0.2rem 0.65rem;
+    border: 1px solid var(--Line);
+    border-radius: 100px;
+    background: var(--Fold);
+    font-size: 0.75rem;
+}
+
+.Projects {
+    background: radial-gradient(var(--Line) 1px, transparent 1.6px) 0 0 / 24px
+        24px;
+}
+.Split {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+h2 small {
+    font: 700 1rem var(--BodyFont);
+    color: var(--Accent);
+    vertical-align: super;
+}
+.Folder {
+    margin-top: 14px;
+    border-top-left-radius: 0;
+    background:
+        radial-gradient(
+            260px at var(--PointerX, 50%) var(--PointerY, -50%),
+            color-mix(in srgb, var(--Tone) 14%, transparent),
+            transparent
+        ),
+        var(--Sheet);
+}
+.Folder::before {
+    content: "";
+    position: absolute;
+    bottom: 100%;
+    left: -1px;
+    width: 45%;
+    height: 14px;
+    background: var(--Tone);
+    clip-path: polygon(0 0, 82% 0, 100% 100%, 0 100%);
+}
+.Compact {
+    margin: 0;
+    gap: 1rem;
+}
+.Meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    color: var(--Muted);
+}
+.Meta b {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-right: 6px;
+    border-radius: 50%;
+}
+.More {
+    display: flex;
+    margin: 2rem auto 0;
+}
+
+.Gallery::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: repeating-linear-gradient(
+        var(--Sheet) 0 31px,
+        var(--Fold) 31px 32px
+    );
+    clip-path: polygon(
+        0 0,
+        25% 2.5rem,
+        50% 0,
+        75% 2.5rem,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+}
+.Tape h2 {
+    display: inline-block;
+    padding: 0.2em 0.7em;
+    background: var(--Ink);
+    color: var(--Paper);
+    rotate: -2deg;
+    clip-path: polygon(3% 0, 100% 0, 97% 100%, 0 100%);
+}
+.Print {
+    position: relative;
+    padding: 10px 10px 12px;
+    background: var(--Sheet);
+    border: 1px solid var(--Line);
+    border-radius: 6px;
+    box-shadow: 0 18px 40px var(--Shadow);
+    rotate: -0.6deg;
+}
+.Print::before,
+.Print::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: -10px;
+    left: -18px;
+    width: 76px;
+    height: 22px;
+    background: color-mix(in srgb, var(--Three) 55%, transparent);
+    rotate: -35deg;
+}
+.Print::after {
+    left: auto;
+    right: -18px;
+    rotate: 35deg;
+}
+.Stage {
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    max-height: 56svh;
+    width: 100%;
+    background: var(--Fold);
+    touch-action: pan-y;
+}
+.Slide {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.Slide img,
+.Slide video {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.Slide .Backdrop {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    filter: blur(22px);
+    opacity: 0.45;
+    scale: 1.2;
+}
+.Controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 10px;
+}
+.Controls span {
+    flex: 1;
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+.Meter {
+    height: 3px;
+    margin-top: 10px;
+    background: linear-gradient(var(--Accent) 0 0) 0 / var(--Fill) 100%
+        no-repeat var(--Fold);
+    transition: background-size 0.4s;
+}
+.Thumbnails {
+    position: relative;
+    display: flex;
+    gap: 0.5rem;
+    overflow-x: auto;
+    margin-top: 1.2rem;
+    padding: 6px 2px;
+    scrollbar-width: none;
+}
+.Thumbnails button {
+    flex: 0 0 64px;
+    height: 46px;
+    padding: 0;
+    overflow: hidden;
+    border: 2px solid var(--Line);
+    border-radius: 8px;
+    background: var(--Sheet);
+    color: var(--Ink);
+    opacity: 0.55;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.Thumbnails button.Active {
+    opacity: 1;
+    border-color: var(--Accent);
+    translate: 0 -4px;
+}
+.Thumbnails img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.Viewer {
+    margin: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    max-width: 95vw;
+    max-height: 95svh;
+}
+.Viewer::backdrop {
+    background: rgb(1 4 9 / 0.92);
+}
+.Viewer img,
+.Viewer video {
+    display: block;
+    max-width: 95vw;
+    max-height: 88svh;
+}
+.Viewer button {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+}
+
+.Contact::after {
+    content: "";
+    position: absolute;
+    inset: 55% 0 0;
+    z-index: -1;
+    background: var(--Fold);
+    clip-path: polygon(0 0, 50% 65%, 100% 0, 100% 100%, 0 100%);
+}
+.Contact h2 {
+    font-size: clamp(3rem, 12vw, 7rem);
+    text-shadow: 5px 5px 0 var(--Line);
+}
+.ContactGrid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 2rem;
+    align-items: start;
+}
+.Channels,
+.Letter {
+    display: grid;
+    gap: 1rem;
+    min-width: 0;
+}
+.Channel {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.2rem;
+    background: var(--Sheet);
+    border-left: 6px solid var(--Tone, var(--Accent));
+    border-radius: 0 40px 40px 0;
+    box-shadow: 0 6px 18px var(--Shadow);
+    text-decoration: none;
+}
+.Channel:hover {
+    translate: 10px 0;
+}
+.Channel span {
+    display: grid;
+    min-width: 0;
+}
+.Channel small {
+    color: var(--Muted);
+}
+.Letter {
+    padding: clamp(1rem, 4vw, 2rem);
+    border: 9px solid transparent;
+    border-radius: 4px;
+    background:
+        linear-gradient(var(--Sheet) 0 0) padding-box,
+        repeating-linear-gradient(
+                45deg,
+                var(--Accent) 0 12px,
+                var(--Sheet) 0 20px,
+                var(--Two) 0 32px,
+                var(--Sheet) 0 40px
+            )
+            border-box;
+    box-shadow: 0 18px 40px var(--Shadow);
+}
+.Pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+label {
+    display: grid;
+    gap: 0.35rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+input,
+textarea {
+    width: 100%;
+    padding: 0.7rem 0.2rem;
+    border: 0;
+    border-bottom: 2px solid var(--Line);
+    background: transparent;
+    color: var(--Ink);
+    font: 400 1rem var(--BodyFont);
+    resize: vertical;
+    transition: border-color 0.3s;
+}
+input:focus,
+textarea:focus {
+    border-color: var(--Accent);
+}
+
+.Footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 2rem max(1.25rem, 50% - 560px)
+        calc(6rem + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--Line);
+    color: var(--Muted);
+    font-size: 0.85rem;
+}
+.Footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+}
+.Footer a {
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .HeroGrid,
+    .ContactGrid,
+    .Pair {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .Avatar {
+        order: -1;
+        width: min(220px, 56vw);
+        margin-top: 1rem;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    *,
+    *::before {
+        animation: none !important;
+    }
+    .Ribbon {
+        overflow-x: auto;
+    }
+}
