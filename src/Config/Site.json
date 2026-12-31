@@ -12,11 +12,7 @@
         "Avatar": "https://github.com/MatrixTM26.png",
         "Email": "anonymous.matrixtm26.dev@gmail.com",
         "Description": "Creator of Emperor Security Research a.k.a EMPSEC. Specialized in adversarial attack, vulnerability research, and offensive tooling development.",
-        "Roles": [
-            "Red Team Operator",
-            "Vulnerability Researcher",
-            "Offensive Tooling Developer"
-        ],
+        "Roles": ["Red Team Operator", "Vulnerability Researcher", "Offensive Tooling Developer"],
         "RoleInterval": 2600
     },
     "Sections": [
@@ -191,46 +187,22 @@
         {
             "Icon": "fa-solid fa-crosshairs",
             "Name": "Offensive Security",
-            "Tags": [
-                "Pen Testing",
-                "Red Team",
-                "Exploit Dev",
-                "Priv Esc",
-                "Post-Exploitation"
-            ]
+            "Tags": ["Pen Testing", "Red Team", "Exploit Dev", "Priv Esc", "Post-Exploitation"]
         },
         {
             "Icon": "fa-solid fa-globe",
             "Name": "Web Security",
-            "Tags": [
-                "SQLi",
-                "XSS/CSRF",
-                "SSRF/XXE",
-                "IDOR",
-                "JWT Attacks",
-                "Auth Bypass"
-            ]
+            "Tags": ["SQLi", "XSS/CSRF", "SSRF/XXE", "IDOR", "JWT Attacks", "Auth Bypass"]
         },
         {
             "Icon": "fa-solid fa-search",
             "Name": "Reconnaissance",
-            "Tags": [
-                "Subdomain Enum",
-                "Port Scan",
-                "Google Dork",
-                "DNS Enum",
-                "Shodan"
-            ]
+            "Tags": ["Subdomain Enum", "Port Scan", "Google Dork", "DNS Enum", "Shodan"]
         },
         {
             "Icon": "fa-solid fa-lock",
             "Name": "Crypto & Forensics",
-            "Tags": [
-                "Hash Cracking",
-                "Steganography",
-                "Packet Analysis",
-                "Log Analysis"
-            ]
+            "Tags": ["Hash Cracking", "Steganography", "Packet Analysis", "Log Analysis"]
         }
     ],
     "GitHub": {
@@ -270,17 +242,7 @@
         },
         {
             "Icon": "fa-solid fa-bug",
-            "Keywords": [
-                "exploit",
-                "vuln",
-                "cve",
-                "raven",
-                "corvus",
-                "phish",
-                "shell",
-                "b4ckstabber",
-                "c2"
-            ]
+            "Keywords": ["exploit", "vuln", "cve", "raven", "corvus", "phish", "shell", "b4ckstabber", "c2"]
         },
         {
             "Icon": "fa-solid fa-screwdriver-wrench",

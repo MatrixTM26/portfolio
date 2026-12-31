@@ -41,18 +41,8 @@ html {
 body {
     background-color: var(--Paper);
     background-image:
-        linear-gradient(
-            135deg,
-            transparent 49.8%,
-            color-mix(in srgb, var(--Line) 45%, transparent) 50%,
-            transparent 50.2%
-        ),
-        linear-gradient(
-            45deg,
-            transparent 49.8%,
-            color-mix(in srgb, var(--Line) 25%, transparent) 50%,
-            transparent 50.2%
-        );
+    linear-gradient(135deg, transparent 49.8%, color-mix(in srgb, var(--Line) 45%, transparent) 50%, transparent 50.2%),
+    linear-gradient(45deg, transparent 49.8%, color-mix(in srgb, var(--Line) 25%, transparent) 50%, transparent 50.2%);
     background-size: 280px 280px;
     color: var(--Ink);
     font: 400 1rem/1.65 var(--BodyFont);
@@ -86,25 +76,25 @@ a {
     --Way: 1;
     opacity: 0;
     transition:
-        opacity 0.7s var(--Delay),
-        transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) var(--Delay),
-        clip-path 0.9s cubic-bezier(0.7, 0, 0.2, 1) var(--Delay),
-        translate 0.3s,
-        rotate 0.2s;
+    opacity 0.7s var(--Delay),
+    transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) var(--Delay),
+    clip-path 0.9s cubic-bezier(0.7, 0, 0.2, 1) var(--Delay),
+    translate 0.3s,
+    rotate 0.2s;
 }
 [data-reveal][data-from="Above"] {
     --Way: -1;
 }
 [data-reveal="Unfold"] {
     transform: perspective(1000px) translateY(calc(var(--Way) * 56px))
-        rotateX(calc(var(--Way) * -24deg));
+    rotateX(calc(var(--Way) * -24deg));
 }
 [data-reveal="Flip"] {
     transform: perspective(900px) rotateY(calc(var(--Way) * 75deg)) scale(0.9);
 }
 [data-reveal="Toss"] {
     transform: translateY(calc(var(--Way) * 80px))
-        rotate(calc(var(--Way) * -7deg)) scale(0.86);
+    rotate(calc(var(--Way) * -7deg)) scale(0.86);
 }
 [data-reveal="Wipe"] {
     clip-path: inset(0 46% round 20px);
@@ -112,7 +102,7 @@ a {
 }
 [data-reveal="Slide"] {
     transform: translateX(calc(var(--Way) * -64px))
-        skewX(calc(var(--Way) * 6deg));
+    skewX(calc(var(--Way) * 6deg));
 }
 [data-reveal][data-shown] {
     opacity: 1;

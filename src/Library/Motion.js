@@ -34,10 +34,7 @@ export function Reveal(Effect, Delay = 0) {
         const Observer = new IntersectionObserver(
             ([Entry]) => {
                 if (!Entry.isIntersecting)
-                    Node.setAttribute(
-                        "data-from",
-                        Entry.boundingClientRect.top < 0 ? "Above" : "Below"
-                    );
+                    Node.setAttribute("data-from", Entry.boundingClientRect.top < 0 ? "Above" : "Below");
                 Node.toggleAttribute("data-shown", Entry.isIntersecting);
             },
             { rootMargin: "-4% 0px" }
@@ -56,7 +53,7 @@ export function Tilt(Node) {
         Node.style.setProperty("--PointerX", `${(Horizontal + 0.5) * 100}%`);
         Node.style.setProperty("--PointerY", `${(Vertical + 0.5) * 100}%`);
         if (Pointer.pointerType === "mouse")
-            Node.style.rotate = `${-Vertical} ${Horizontal} 0 ${Math.hypot(Horizontal, Vertical) * 14}deg`;
+            Node.style.rotate = `${ - Vertical} ${Horizontal} 0 ${Math.hypot(Horizontal, Vertical) * 14}deg`;
     };
     const Leave = () => (Node.style.rotate = "");
     Node.addEventListener("pointermove", Move);
